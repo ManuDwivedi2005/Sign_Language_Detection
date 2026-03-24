@@ -1,0 +1,17 @@
+# Virtual Environment
+sign_env/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data and Models (Optional: ignore large datasets if they grow too big)
+*.pickle
+*.csv
+
+# System Files
+.DS_Store
+Thumbs.db
